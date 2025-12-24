@@ -1,0 +1,231 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MainOR",
+            "request": "launch",
+            "mainClass": "MainOR",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "MainE",
+            "request": "launch",
+            "mainClass": "MainE",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Instance",
+            "request": "launch",
+            "mainClass": "Instance",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Instance_D",
+            "request": "launch",
+            "mainClass": "Instance_D",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Static_D",
+            "request": "launch",
+            "mainClass": "Static_D",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "MatrixMultiplication",
+            "request": "launch",
+            "mainClass": "MatrixMultiplication",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "SimpleStaticMethod",
+            "request": "launch",
+            "mainClass": "SimpleStaticMethod",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "VariableDifferences",
+            "request": "launch",
+            "mainClass": "VariableDifferences",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "MergeSortedArrays",
+            "request": "launch",
+            "mainClass": "MergeSortedArrays",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "RemoveDuplicates",
+            "request": "launch",
+            "mainClass": "RemoveDuplicates",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "SortedArray",
+            "request": "launch",
+            "mainClass": "SortedArray",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "BankDemo",
+            "request": "launch",
+            "mainClass": "BankDemo",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "BankInterestCalculator",
+            "request": "launch",
+            "mainClass": "BankInterestCalculator",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "ArrayMethod",
+            "request": "launch",
+            "mainClass": "ArrayMethod",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "AreaCalculation",
+            "request": "launch",
+            "mainClass": "AreaCalculation",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "CylinderCalculation",
+            "request": "launch",
+            "mainClass": "CylinderCalculation",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Student",
+            "request": "launch",
+            "mainClass": "Student",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "BubbleSort",
+            "request": "launch",
+            "mainClass": "BubbleSort",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "BinarySearch",
+            "request": "launch",
+            "mainClass": "BinarySearch",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Pattern",
+            "request": "launch",
+            "mainClass": "Pattern",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "LinearSearch",
+            "request": "launch",
+            "mainClass": "LinearSearch",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Array",
+            "request": "launch",
+            "mainClass": "Array",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "WordCounter",
+            "request": "launch",
+            "mainClass": "WordCounter",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "VowelCounter",
+            "request": "launch",
+            "mainClass": "VowelCounter",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "ArmstrongCheck",
+            "request": "launch",
+            "mainClass": "ArmstrongCheck",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Input",
+            "request": "launch",
+            "mainClass": "Input",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Sum",
+            "request": "launch",
+            "mainClass": "Sum",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "SumOfLoops",
+            "request": "launch",
+            "mainClass": "SumOfLoops",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Largest",
+            "request": "launch",
+            "mainClass": "Largest",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Hello",
+            "request": "launch",
+            "mainClass": "Hello",
+            "projectName": "JAVA_7ee0119b"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "PalindromeCheck",
+            "request": "launch",
+            "mainClass": "PalindromeCheck",
+            "projectName": "JAVA_7ee0119b"
+        }
+    ]
+}
